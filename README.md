@@ -40,7 +40,7 @@ cd pokedex
 
 3. Abra o arquivo "index.html" no navegador de sua preferência
 
-!\[Site da Pokedex](ilustracaopokedex.png)
+![Site da Pokedex](ilustracaopokedex.png)
 
 ## Endpoints da CRUD (localhost:8080)
 
